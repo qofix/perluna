@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Стоматологія «Перлина» — Вінниця</title>
+  <meta name="description" content="Стоматологічна клініка «Перлина» у Вінниці. Сучасне обладнання, кваліфіковані лікарі, гнучка оплата. Запис за телефонами (068) 999 65 95, (063) 458 99 66." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #eaf8ff;
+      --fg: #002033;
+      --muted: #406070;
+      --brand: #3cbcff;
+      --card: #ffffff;
+      --card2: #dff5ff;
+      --border: #aadfff;
+      --accent: #4dd0e1;
+    }
+
+    html,body { height:100%; margin:0; font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color:var(--fg); background: var(--bg); line-height:1.6; }
+
+    .hero-header {
+      position: relative;
+      background: url("https://storage.googleapis.com/kamon-prod-310124/2a74307c-a0c2-4896-ba4e-c4d129615575/c8xtv9blh0-PXL_20210902_0712199.jpg") center center no-repeat;
+      background-size: contain;
+      background-color: #002033;
+      color: white;
+      min-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .hero-header .overlay {
+      background: rgba(0, 32, 51, 0.55);
+      height: 100%;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .topnav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1rem 2rem;
+    }
+
+    .topnav nav {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .topnav nav a {
+      color: #e0f7ff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: opacity .2s ease;
+    }
+
+    .topnav nav a:hover {
+      opacity: .85;
+    }
+
+    .btn {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--brand), var(--accent));
+      color: #001018;
+      font-weight: 700;
+      padding: .75rem 1rem;
+      border-radius: 14px;
+      box-shadow: 0 10px 24px rgba(56,189,248,.25);
+      transition: transform .15s ease;
+      text-decoration: none;
+    }
+
+    .btn:hover { transform: translateY(-1px); }
+
+    .hero {
+      text-align: center;
+      padding: 5rem 1rem 3rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 6vw, 3.25rem);
+      line-height: 1.1;
+      margin: 0 0 .5rem;
+    }
+
+    .hero p {
+      color: #e0f7ff;
+      margin: .25rem 0;
+    }
+
+    .badge {
+      display:inline-block;
+      padding:.25rem .6rem;
+      border:1px solid rgba(255,255,255,.4);
+      border-radius:999px;
+      font-size:.9rem;
+      margin-bottom:.75rem;
+      background: rgba(0,0,0,0.2);
+    }
+
+    .cta { margin-top:1.25rem; display:flex; gap:.75rem; justify-content:center; flex-wrap:wrap }
+
+    .container { width:min(1200px, 92%); margin-inline:auto; }
+    .section { padding:3.5rem 0; }
+    .section h2 { font-size: clamp(1.4rem, 3.8vw, 2.2rem); margin:0 0 1.25rem; text-align:center; }
+    .muted { color:var(--muted); }
+
+    .grid { display:grid; gap:1.25rem; }
+    .grid.cols-2 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .grid.cols-3 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .grid.cols-4 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+
+    .card {
+      background:linear-gradient(180deg, var(--card), var(--card2));
+      border:1px solid var(--border);
+      border-radius:18px;
+      padding:1.25rem;
+    }
+
+    .card .icon {
+      width:60px; height:60px; border-radius:10px;
+      display:grid; place-items:center;
+      margin-bottom:.75rem;
+      background:rgba(56,189,248,.1);
+      border:1px solid rgba(56,189,248,.25);
+    }
+
+      .card .members {
+          width: 240px;
+          height: auto;
+          border-radius: 10px;
+          box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+          display: block;
+          margin: 0 auto;
+      }
+
+    .team .member { display:flex; flex-direction:column; gap:.5rem; }
+    .member h3 { margin:.25rem 0 .25rem; font-size:1.1rem; }
+    .member .role { color:#2a8fbf; font-weight:600; }
+
+    .contacts .block {
+      background:linear-gradient(180deg, var(--card), var(--card2));
+      border:1px solid var(--border);
+      border-radius:18px;
+      padding:1rem;
+    }
+
+    .pill {
+      display:inline-flex;
+      align-items:center;
+      gap:.5rem;
+      padding:.35rem .6rem;
+      border:1px solid var(--border);
+      border-radius:999px;
+      color:#007bbd;
+      font-weight:600;
+      text-decoration:none;
+    }
+
+    .footer {
+      padding:2rem 0;
+      border-top:1px solid var(--border);
+      color:var(--muted);
+      text-align:center;
+    }
+
+    @media (max-width:600px) {
+      .topnav { flex-wrap: wrap; text-align:center; }
+      .topnav nav { justify-content:center; flex-wrap:wrap; }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="hero-header">
+    <div class="overlay">
+      <div class="container topnav">
+        <div class="grow"><strong>Стоматологія «Перлина»</strong></div>
+        <nav>
+          <a href="#about">Про клініку</a>
+          <a href="#services">Послуги</a>
+          <a href="#team">Спеціалісти</a>
+          <a href="#contacts">Контакти</a>
+        </nav>
+        <a class="btn" href="tel:+380689996595">Подзвонити</a>
+      </div>
+
+      <div class="hero container">
+        <div class="badge">м. Вінниця · вул. Академіка Янгеля, 30</div>
+        <h1>Стоматологічна клініка<br>«Перлина»</h1>
+        <p>Сучасне обладнання · Кваліфіковані стоматологи · Гнучка система оплати</p>
+        <div class="cta">
+          <a class="btn" href="tel:+380689996595">Запис: (068) 999 65 95</a>
+          <a class="btn" href="tel:+380634589966">Запис: (063) 458 99 66</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>Про клініку</h2>
+      <p class="muted">Послуги стоматологічної клініки «Перлина» відрізняються бездоганною якістю виконання та повним охопленням усіх проблем. Наше правило — персоналізований підхід: ми не штампуємо однакові алгоритми, а розробляємо індивідуальні рішення для кожного пацієнта. Наші лікарі підбирають оптимальний варіант як за функціональністю, так і за вартістю лікування. Здоров’я вашої ротової порожнини — у надійних руках!</p>
+
+      <div class="grid cols-4" style="margin-top:1.25rem">
+        <div class="card">
+          <div class="icon"><img src="https://dentalproduct.ua/files/products/u200_q.300x300w.jpg" alt="Обладнання" width="80" height="80"></div>
+          <h3>Сучасне обладнання</h3>
+          <p class="muted">Європейське обладнання з необхідними сертифікатами та ліцензіями. Стерилізація інструментів автоклавами MELAG.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><img src="https://konkurent.ua/media/uploads/prev/2019/05/19/15/26/00/6ba58dd51083f61f356652a305bd631e.png" alt="Стоматологи" width="106" height="80"></div>
+          <h3>Кваліфіковані стоматологи</h3>
+          <p class="muted">Лікарі з вищою профосвітою та високою кваліфікацією.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><img src="https://images.prom.ua/5673009167_w200_h200_obzornyj-odnorazovyj-lotok.jpg" alt="Перша консультація" width="90" height="80"></div>
+          <h3>Перша консультація — безкоштовно</h3>
+          <p class="muted">Діагностика ротової порожнини та обговорення варіантів лікування — безкоштовно.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><img src="https://cdn-icons-png.flaticon.com/512/4206/4206276.png" alt="Оплата" width="80" height="80"></div>
+          <h3>Гнучка система оплати</h3>
+          <p class="muted">Оплата в кредит та знижки для пільгових категорій громадян.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="container">
+      <h2>Наші послуги</h2>
+      <div class="grid cols-2" style="margin-top:1.25rem">
+        <div class="card"><h3>Терапевтична стоматологія</h3><p class="muted">Лікування карієсу, тріщин емалі, клиноподібних дефектів, художня реставрація, лікування кореневих каналів.</p></div>
+        <div class="card"><h3>Пародонтологія та гігієна</h3><p class="muted">Зняття зубних відкладень; лікування ясен і пародонтиту.</p></div>
+        <div class="card"><h3>Ортодонтія</h3><p class="muted">Усунення патологій прикусу та відновлення функцій жувального апарату.</p></div>
+        <div class="card"><h3>Ортопедична стоматологія</h3><p class="muted">Відновлення втрачених зубів знімними і незнімними конструкціями.</p></div>
+        <div class="card"><h3>Хірургічна стоматологія</h3><p class="muted">Видалення зубів, імплантація, синус-ліфтинг, пластика слизової, складні видалення зубів мудрості.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" class="section">
+    <div class="container">
+      <h2>Наші спеціалісти</h2>
+      <div class="grid cols-3 team">
+        <div class="card member">
+          <img src="1.jpg" class="members">
+          <h3>Шершньов Роман Владиславович</h3>
+          <div class="role">Лікар-стоматолог, ортопед, керівник закладу</div>
+          <p class="muted">Закінчив стоматологічний факультет ВНМУ ім. М.І. Пирогова (2006). Спеціалізація: протезування, вініри, вкладки, імпланти.</p>
+        </div>
+        <div class="card member">
+            <img src="2.jpg" class="members">
+            <h3>Похвіщев Артур Станіславович</h3>
+            <div class="role">Лікар-стоматолог, терапевт, хірург</div>
+            <p class="muted">ВНМУ ім. М.І. Пирогова (2017). Спеціалізується на лікуванні, протезуванні, хірургії. Постійно навчається та вдосконалює свій професіоналізм.</p>
+        </div>
+        <div class="card member">
+            <img src="3.jpg" class="members">
+            <h3>Шершньова Віта Анатоліївна</h3>
+            <div class="role">Лікар-стоматолог, дитячий стоматолог</div>
+            <p class="muted">ВНМУ ім. М.І. Пирогова (2008). Спеціалізується на лікуванні дітей та дорослих, парадонтології, протезуванні та ендодонтії. Працює за європейськими стандартами, створює комфортну атмосферу.</p>
+        </div>
+        <div class="card member">
+            <img src="4.jpg" class="members">
+            <h3>Паюк Михайло Ігорович</h3>
+            <div class="role">Хірург-імплантолог</div>
+            <p class="muted">ВНМУ ім. М.І. Пирогова (2019). Щелепно-лицевий хірург ВМКЛ ШМД. Навчання проходив у відомих щелепно-лицевих хірургів , хірургів-стоматологів та імплантологів.</p>
+        </div>
+        <div class="card member">
+            <img src="5.jpg" class="members">
+            <h3>Дасига Денис Михайлович</h3>
+            <div class="role">Лікар-стоматолог, ортодонт.</div>
+            <p class="muted">ВНМУ ім. М.І. Пирогова (2018). Спеціалізується на виправленні прикусу у дітей та дорослих, виконує встановлення пластинок та брекетів.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts" class="section contacts">
+    <div class="container">
+      <h2>Контакти</h2>
+      <div class="grid cols-3">
+        <div class="block">
+          <h3>Запис на прийом</h3>
+          <p><a class="pill" href="tel:+380689996595">☎ (068) 999 65 95</a></p>
+          <p><a class="pill" href="tel:+380634589966">☎ (063) 458 99 66</a></p>
+        </div>
+        <div class="block">
+          <h3>Ми знаходимося</h3>
+          <p>м. Вінниця, вул. Академіка Янгеля, 30</p>
+          <p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Вінниця,+вул.+Академіка+Янгеля,+30">Відкрити карту</a></p>
+        </div>
+        <div class="block">
+          <h3>Години роботи</h3>
+          <p>Пн–Пт: 9:00–19:00<br>Сб: 9:00–15:00<br>Нд: вихідний</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      © 2025 Стоматологія «Перлина», м. Вінниця. Усі права захищено.
+    </div>
+  </footer>
+</body>
+</html>
